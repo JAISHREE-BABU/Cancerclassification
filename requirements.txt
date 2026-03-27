@@ -1,0 +1,11 @@
+torch
+torchvision
+medmnist
+numpy
+pandas
+matplotlib
+scikit-learn
+streamlit
+pillow
+fpdf
+opencv-python-headless
