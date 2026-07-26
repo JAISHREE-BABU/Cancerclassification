@@ -48,3 +48,4 @@ The dataset consists of 9 classes of tissue types indicating different colon tis
    ```bash
    streamlit run app.py
    ```
+<img width="2870" height="1454" alt="image" src="https://github.com/user-attachments/assets/3466ad9f-4097-4378-8b8a-51508684f45f" />
